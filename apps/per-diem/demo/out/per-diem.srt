@@ -1,0 +1,91 @@
+1
+00:00:03,208 --> 00:00:06,746
+Year-end summit travel spans three cities, partial
+
+2
+00:00:06,746 --> 00:00:10,568
+days, hotel breakfasts, and a thirty-eight-night stay.
+
+3
+00:00:11,018 --> 00:00:13,738
+Per Diem turns every travel day into an
+
+4
+00:00:13,738 --> 00:00:16,528
+ink entry stamp across an open passport.
+
+5
+00:00:16,978 --> 00:00:21,540
+City shapes tell Zurich, London, and Toronto apart, while the
+
+6
+00:00:21,540 --> 00:00:25,428
+inner ring fills clockwise as the allowance is used.
+
+7
+00:00:27,496 --> 00:00:32,086
+Switch to the Receipts lens to spotlight missing lodging documentation.
+
+8
+00:00:32,536 --> 00:00:36,089
+Dotted-line stamps await a receipt reference and stay
+
+9
+00:00:36,089 --> 00:00:38,636
+at zero payable until one is attached.
+
+10
+00:00:39,445 --> 00:00:44,685
+Clicking an over-cap day in the Today panel focuses its crooked double-impression stamp.
+
+11
+00:00:45,135 --> 00:00:48,053
+The inspector breaks down the exact day fraction,
+
+12
+00:00:48,053 --> 00:00:50,555
+meal deductions, FX rate, and lodging cap.
+
+13
+00:00:51,361 --> 00:00:53,997
+Switching View as to Traveller filters the
+
+14
+00:00:53,997 --> 00:00:56,381
+passport down to only their own trips.
+
+15
+00:00:56,831 --> 00:01:00,391
+Switching back to Approver brings the full team queue into view.
+
+16
+00:01:01,194 --> 00:01:04,862
+In Stamp, per-diem is flat: trying to file an actual
+
+17
+00:01:04,862 --> 00:01:09,024
+meal claim on a per-diem day is rejected as double-dipping.
+
+18
+00:01:09,474 --> 00:01:12,947
+Logging a lodging claim without a receipt is accepted
+
+19
+00:01:12,947 --> 00:01:16,224
+into the ledger, but flagged and held from payout.
+
+20
+00:01:17,027 --> 00:01:20,698
+Itinerary previews every day in USD, showing the mid-trip
+
+21
+00:01:20,698 --> 00:01:24,497
+Zurich rate change and the night-thirty-one long-stay drop.
+
+22
+00:01:25,304 --> 00:01:29,359
+Finally, Expense claim reconciles payable totals with missing
+
+23
+00:01:29,359 --> 00:01:32,484
+receipts held back, ready to export to finance.
